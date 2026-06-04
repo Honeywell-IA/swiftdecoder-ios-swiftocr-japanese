@@ -189,10 +189,6 @@
 	<dict>
 		<key>ios-arm64/OCRJapanese.framework/FBLPromises_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Z0fk4W5Lt+ANE93mw55r99iEFG8=
-			</data>
 			<key>hash2</key>
 			<data>
 			tWpA/galq/QDp9hF8J8n5EJaHe17Y4mz+0esrgj5y58=
@@ -200,10 +196,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ZajnvEs/MYRS3X4TPLAhBWi8mc4=
-			</data>
 			<key>hash2</key>
 			<data>
 			dLDNcvwjwe8wLyLuJ1P2GBfNxa8P96fy0GMrUk+4rOo=
@@ -211,10 +203,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GTMSessionFetcher_Core_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			rBE7pMuqRUEUAXIR54Dr1qx4XRw=
-			</data>
 			<key>hash2</key>
 			<data>
 			hQJ68nZW9mEPa2MZkSuLrgwA+NSx4sqPLBTUxLPdhzA=
@@ -222,10 +210,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GqeAMkwbcNQeG0K4qQhQh2vHhHo=
-			</data>
 			<key>hash2</key>
 			<data>
 			PkqTy+hqzvfdfgY6KMhJmS9Vbn9SytxfN8HosOG1RoY=
@@ -233,10 +217,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleDataTransport_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			chn4wXt+GNG/O9EpjqW1kfm2NX4=
-			</data>
 			<key>hash2</key>
 			<data>
 			AJbZSXpxVFI1frLdVDeAh+JVgNhlnfHDKywcKWpyTO0=
@@ -244,10 +224,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			WXQUJr75eMRgiVnLGyf8Gr3uLUU=
-			</data>
 			<key>hash2</key>
 			<data>
 			z7s8T3ambVNpi66R9xEMAPIUjm5vE619MlkpCbwBDlE=
@@ -255,10 +231,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleToolboxForMac_Logger_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			edszBVwLgwGxfgIC2YawLYYWgs0=
-			</data>
 			<key>hash2</key>
 			<data>
 			2Or2/lrxgvKinbVWgh2UIe6U/8sRSVNdCtl5ALXsNTw=
@@ -266,10 +238,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			GqeAMkwbcNQeG0K4qQhQh2vHhHo=
-			</data>
 			<key>hash2</key>
 			<data>
 			PkqTy+hqzvfdfgY6KMhJmS9Vbn9SytxfN8HosOG1RoY=
@@ -277,10 +245,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleToolboxForMac_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Si+nXBc6E31b8br/aS+TBJjBOa4=
-			</data>
 			<key>hash2</key>
 			<data>
 			Poih7EvqEzFxIDj66ihi29+CxK4WEfvs8j4VwF4QgDw=
@@ -288,10 +252,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ZajnvEs/MYRS3X4TPLAhBWi8mc4=
-			</data>
 			<key>hash2</key>
 			<data>
 			dLDNcvwjwe8wLyLuJ1P2GBfNxa8P96fy0GMrUk+4rOo=
@@ -299,10 +259,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleUtilities_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			uBOj6i/M3WiHxUd0NtkxQ7sA3zo=
-			</data>
 			<key>hash2</key>
 			<data>
 			DePv8ajyCWp7CJ4+5zsG85FcBFmem2aZuL0KCYBQrT8=
@@ -310,10 +266,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TrRzpkxcmDwPf9xXhrQKnuRceyI=
-			</data>
 			<key>hash2</key>
 			<data>
 			jxZCM8XSFfsGzrh4STQCHd3X05qJ15Xla6XIMqsPs/c=
@@ -321,10 +273,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/Headers/JapaneseRecognizer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			+qbtshAcpHwAwlDHMSOwUygyKLo=
-			</data>
 			<key>hash2</key>
 			<data>
 			25AoFaR07W89xWNtfkW/pjZGpKJ4PwoTqmbydwDoALs=
@@ -332,10 +280,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/Headers/OCRJapanese.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ngO82j6U0TDN8EClQBKjn3QB5j8=
-			</data>
 			<key>hash2</key>
 			<data>
 			i5tOYV7NWBEVeDXhN8YTi1LpJQiiuywGvm2sVSwD514=
@@ -343,10 +287,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ycDvbNN7vk9WfrPFZqLert6ISoY=
-			</data>
 			<key>hash2</key>
 			<data>
 			l1m3ivEjv2PMJFbOCflXCLRS99Q0A/ac0pejO2p2Dx4=
@@ -354,10 +294,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			iAUeRgIMjXzd3YxqUmmOQAfwSSo=
-			</data>
 			<key>hash2</key>
 			<data>
 			3kR6iFZ5XhqLk2uqAYKLU9jsrjro3Imz/7rzLJP5le0=
@@ -365,10 +301,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/region_proposal_text_detector_tflite_vertical.bincfg</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6yAjFG4m90xpSmgqne5+m+vbH94=
-			</data>
 			<key>hash2</key>
 			<data>
 			Tpvc8662Im0N94ENXq3Or7x8hAR0Vw4PyB2I0fhpsLo=
@@ -376,10 +308,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/rpn_lstm_engine_tflite_ja_la.bincfg</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			oYaQKiRlft1F8W0nTHbAXSJlQfQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			5CciyJ5dm6KtmQLLkbfoliOeVF+02jH7hcqWLNCBAd0=
@@ -387,10 +315,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/rpn_text_detector_mobile_space_to_depth_quantized_v2.tflite</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6ny23cax5EGQNgpJKSnhJUhpxtQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			KQajsAlTNRgTxJFzQeGXEH7SqqwtF2UIkHWNwZAnHe4=
@@ -398,10 +322,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_langid.tflite</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			/LcQXDvm1hHXPLE3IVulrhpZePE=
-			</data>
 			<key>hash2</key>
 			<data>
 			f5Mfb3wd0OxZGs53gN+RZFpFD6/INQXz/0XOXvfIRBs=
@@ -409,10 +329,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_ja_0.1.bincfg</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			wKwF1fe2+XORjcB+LHIqFQnUYb8=
-			</data>
 			<key>hash2</key>
 			<data>
 			zHM9QeuI2Pe4smM9ojhhkwrJ2QXL0BUsfd24q356jUo=
@@ -420,10 +336,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_ja_0.1.class_lst</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			pJ11ERJfToRR77ML9UJROAABoyE=
-			</data>
 			<key>hash2</key>
 			<data>
 			MQelo8D2vigmgZnaGghQKxvM0Jx5WdfSvoRfBv0EIO4=
@@ -431,10 +343,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_ja_0.1.conv_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TUnJryped4LL3Lh9tFv/52JbyMc=
-			</data>
 			<key>hash2</key>
 			<data>
 			8wgBRTA8/HSgqzEFpx61axkR7w8Yb4aq13vtaKC4mJQ=
@@ -442,10 +350,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_ja_0.1.lstm_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			2S0kEX8LYv4bn1t565LhsFTaK4c=
-			</data>
 			<key>hash2</key>
 			<data>
 			hl/SW/BIUFJRJhtnv27Wn2MUpdDzNuZ5CymqJZ9BNdg=
@@ -453,10 +357,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_latin_0.3.bincfg</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			66UmXr+gf7XJ71vLnqjAwes9Mnw=
-			</data>
 			<key>hash2</key>
 			<data>
 			oFDru3MHCMhVaoh3k7h/zhLun/pRevxSBccdRiS9e8c=
@@ -464,10 +364,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_latin_0.3.class_lst</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			68PK2+uslXMmEpqkRadeVy2t0PE=
-			</data>
 			<key>hash2</key>
 			<data>
 			VRUPJ3nQeTbJ+/i+y7hWf+PqWta22UQkWClpWorpaPo=
@@ -475,10 +371,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_latin_0.3.conv_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			BQIj06B3MVer0TIFCE1lwPQqAQ8=
-			</data>
 			<key>hash2</key>
 			<data>
 			ZKunGbTtHuWz1IhsWq8LGsBRv1h56bCOhh4OKeIKCKc=
@@ -486,10 +378,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_lstm_recognizer_latin_0.3.lstm_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			oYS7+p9yJEEy3UOE1YgjDNNbLAM=
-			</data>
 			<key>hash2</key>
 			<data>
 			DtYuT74PxcQJCuxHOxNuGI+ChZB2XAKDgjWNrds8y24=
@@ -497,10 +385,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_script_detector_0.3.bincfg</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			5MmtO8fgFZsFpMhfSx6SQO3xCPc=
-			</data>
 			<key>hash2</key>
 			<data>
 			1CI8I82O49PUmZ1OELsW7AuBGfiBLl5m5k6QfFUI8hs=
@@ -508,10 +392,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_script_detector_0.3.conv_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			fhAXDMdVrwuXF7oJd7GqC1q2Hlc=
-			</data>
 			<key>hash2</key>
 			<data>
 			Fr6fwMDJQpzDcU1dLoZixTvSjPADE3XiN9sojcjajV8=
@@ -519,10 +399,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/JapaneseOCRResources.bundle/tflite_script_detector_0.3.lstm_model</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			zci5bAUMLsNm5zn+xMeKJmtX8pE=
-			</data>
 			<key>hash2</key>
 			<data>
 			IoGgFob5/5Fk8qEu10OBjiuOCvaufHMkCSTXA0LT8ss=
@@ -530,10 +406,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			masHvP/Npw1XuZx52MzLsNErSoA=
-			</data>
 			<key>hash2</key>
 			<data>
 			P32eMbm4dezV9aL10zE3K7TaUHUkkeo2f6XkpJq2x2w=
@@ -541,10 +413,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/OCRJapanese</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tM4uDfIMC88RuNkhzVekod10jBQ=
-			</data>
 			<key>hash2</key>
 			<data>
 			/aGAjXR5vgytYxTfEvSybDsddPwil3dzeytZw1aJpQc=
@@ -552,10 +420,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			XpWGxZJKYZy/pch7+W2uihULqaM=
-			</data>
 			<key>hash2</key>
 			<data>
 			XbzgVoBp9AS5ywUOk4ZX8tCt4xBVEQSaS6FuXWNW5wk=
@@ -563,10 +427,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			5ZBkwg/nsTQZmgPat3MnGjzn+Yw=
-			</data>
 			<key>hash2</key>
 			<data>
 			Bts/eHjtqAQSjLrTCNFKNtleGLqOx9Yp12gdwEAM7Wc=
@@ -574,10 +434,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/nanopb_Privacy.bundle/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Gm++4CM0QGzCvX2vz5ieiUQzmYg=
-			</data>
 			<key>hash2</key>
 			<data>
 			ugvPx70QC9yZtheRUc7klwtfM14CL3IdbYOL8FZXZ6M=
@@ -585,10 +441,6 @@
 		</dict>
 		<key>ios-arm64/OCRJapanese.framework/nanopb_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			KY5lfwC2TvsgFj4wt7hkMmainbs=
-			</data>
 			<key>hash2</key>
 			<data>
 			cpujy9D0WMeM1h7fFzUO2v4ONMqG4xTsZMjLIszSG1Q=
@@ -596,10 +448,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/Headers/JapaneseRecognizer.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			1+8gDmWBaYvpGPqbC4P0d19+Tmg=
-			</data>
 			<key>hash2</key>
 			<data>
 			+a5Aqdc3BNCoc4HywcMmhaVQOZSvcVNKQst46Yf8XlQ=
@@ -607,10 +455,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/Headers/OCRJapanese.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ngO82j6U0TDN8EClQBKjn3QB5j8=
-			</data>
 			<key>hash2</key>
 			<data>
 			i5tOYV7NWBEVeDXhN8YTi1LpJQiiuywGvm2sVSwD514=
@@ -618,10 +462,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/Info.plist</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			JXmd1WGXeTYx3mrqaGXRGLP9GWE=
-			</data>
 			<key>hash2</key>
 			<data>
 			OUZ42Qdl+IXMCPHhok4JavD1x1kNIvND6h8Ua8LF1wM=
@@ -629,10 +469,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			masHvP/Npw1XuZx52MzLsNErSoA=
-			</data>
 			<key>hash2</key>
 			<data>
 			P32eMbm4dezV9aL10zE3K7TaUHUkkeo2f6XkpJq2x2w=
@@ -640,10 +476,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/OCRJapanese</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			6M+0XHlvMwTif3KzYY0dygze5o0=
-			</data>
 			<key>hash2</key>
 			<data>
 			lYpXEPg+SkSebUpDcpAjEZlx0oh5kWn90FUwtKm0YbE=
@@ -651,10 +483,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			XpWGxZJKYZy/pch7+W2uihULqaM=
-			</data>
 			<key>hash2</key>
 			<data>
 			XbzgVoBp9AS5ywUOk4ZX8tCt4xBVEQSaS6FuXWNW5wk=
@@ -662,10 +490,6 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/OCRJapanese.framework/_CodeSignature/CodeResources</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			48ERnidbjc1jXSx5L9vfekuNsJw=
-			</data>
 			<key>hash2</key>
 			<data>
 			f4e24/yTDD27iETOn9SZbZHVKc8HgRCe8+UZZaGSQxg=
