@@ -1,8 +1,8 @@
 Pod::Spec.new do |spec|
   spec.name               = "OCRJapanese"
-  spec.version            = "6.2.3"
-  spec.platform = :ios, '13.0'
-  spec.ios.deployment_target = '13.0'
+  spec.version            = "6.9.2"
+  spec.platform = :ios, '15.0'
+  spec.ios.deployment_target = '15.0'
   spec.summary            = "OCRJapanese"
   spec.description        = "Honeywell OCRJapanese Scanning SDK"
   spec.homepage           = "https://www.honeywell.com/us/en"
